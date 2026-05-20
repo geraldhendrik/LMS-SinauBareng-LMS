@@ -1,0 +1,147 @@
+13:32:08  [main] 	Initializing Control Panel
+13:32:08  [main] 	Windows Version:  Home  64-bit
+13:32:08  [main] 	XAMPP Version: 8.2.4
+13:32:08  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+13:32:08  [main] 	You are not running with administrator rights! This will work for
+13:32:08  [main] 	most application stuff but whenever you do something with services
+13:32:08  [main] 	there will be a security dialogue or things will break! So think 
+13:32:08  [main] 	about running this application with administrator rights!
+13:32:08  [main] 	XAMPP Installation Directory: "d:\documents\moodlewindowsinstaller-latest-500\server\"
+13:32:08  [main] 	Checking for prerequisites
+13:32:08  [main] 	All prerequisites found
+13:32:08  [main] 	Initializing Modules
+13:32:08  [mysql] 	XAMPP MySQL is already running on port 3306
+13:32:08  [main] 	The FileZilla module is disabled
+13:32:08  [main] 	The Mercury module is disabled
+13:32:08  [Tomcat] 	Problem detected: Tomcat Not Found!
+13:32:08  [Tomcat] 	Disabling Tomcat buttons
+13:32:08  [Tomcat] 	Run this program from your XAMPP root directory!
+13:32:08  [Tomcat] 	Problem detected: Required Tool catalina_start.bat Not Found!
+13:32:08  [Tomcat] 	Problem detected: Required Tool catalina_stop.bat Not Found!
+13:32:08  [Tomcat] 	Problem detected: Required Tool catalina_service.bat Not Found!
+13:32:08  [main] 	Starting Check-Timer
+13:32:08  [main] 	Control Panel Ready
+13:32:18  [Apache] 	Status change detected: stopped
+13:32:18  [Apache] 	Error: Apache shutdown unexpectedly.
+13:32:18  [Apache] 	This may be due to a blocked port, missing dependencies, 
+13:32:18  [Apache] 	improper privileges, a crash, or a shutdown by another method.
+13:32:18  [Apache] 	Press the Logs button to view error logs and check
+13:32:18  [Apache] 	the Windows Event Viewer for more clues
+13:32:18  [Apache] 	If you need more help, copy and post this
+13:32:18  [Apache] 	entire log window on the forums
+13:34:18  [Apache] 	Status change detected: running
+13:34:26  [Apache] 	Status change detected: stopped
+13:34:26  [Apache] 	Error: Apache shutdown unexpectedly.
+13:34:26  [Apache] 	This may be due to a blocked port, missing dependencies, 
+13:34:26  [Apache] 	improper privileges, a crash, or a shutdown by another method.
+13:34:26  [Apache] 	Press the Logs button to view error logs and check
+13:34:26  [Apache] 	the Windows Event Viewer for more clues
+13:34:26  [Apache] 	If you need more help, copy and post this
+13:34:26  [Apache] 	entire log window on the forums
+13:35:16  [main] 	Deinitializing Modules
+13:35:16  [main] 	Deinitializing Control Panel
+
+13:24:40  [main] 	Initializing Control Panel
+13:24:40  [main] 	Windows Version:  Home  64-bit
+13:24:40  [main] 	XAMPP Version: 8.2.4
+13:24:40  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+13:24:40  [main] 	You are not running with administrator rights! This will work for
+13:24:40  [main] 	most application stuff but whenever you do something with services
+13:24:40  [main] 	there will be a security dialogue or things will break! So think 
+13:24:40  [main] 	about running this application with administrator rights!
+13:24:40  [main] 	XAMPP Installation Directory: "d:\documents\moodlewindowsinstaller-latest-500\server\"
+13:24:40  [main] 	Checking for prerequisites
+13:24:42  [main] 	All prerequisites found
+13:24:42  [main] 	Initializing Modules
+13:24:42  [main] 	The FileZilla module is disabled
+13:24:42  [main] 	The Mercury module is disabled
+13:24:42  [Tomcat] 	Problem detected: Tomcat Not Found!
+13:24:42  [Tomcat] 	Disabling Tomcat buttons
+13:24:42  [Tomcat] 	Run this program from your XAMPP root directory!
+13:24:42  [Tomcat] 	Problem detected: Required Tool catalina_start.bat Not Found!
+13:24:42  [Tomcat] 	Problem detected: Required Tool catalina_stop.bat Not Found!
+13:24:42  [Tomcat] 	Problem detected: Required Tool catalina_service.bat Not Found!
+13:24:42  [main] 	Starting Check-Timer
+13:24:42  [main] 	Control Panel Ready
+13:24:52  [Apache] 	Attempting to start Apache app...
+13:24:53  [mysql] 	Attempting to start MySQL app...
+13:25:24  [Apache] 	Status change detected: running
+13:25:24  [mysql] 	Status change detected: running
+13:25:54  [Apache] 	Status change detected: stopped
+13:25:54  [Apache] 	Error: Apache shutdown unexpectedly.
+13:25:54  [Apache] 	This may be due to a blocked port, missing dependencies, 
+13:25:54  [Apache] 	improper privileges, a crash, or a shutdown by another method.
+13:25:54  [Apache] 	Press the Logs button to view error logs and check
+13:25:54  [Apache] 	the Windows Event Viewer for more clues
+13:25:54  [Apache] 	If you need more help, copy and post this
+13:25:54  [Apache] 	entire log window on the forums
+13:27:33  [Apache] 	Status change detected: running
+13:29:50  [Apache] 	Status change detected: stopped
+13:29:50  [Apache] 	Error: Apache shutdown unexpectedly.
+13:29:50  [Apache] 	This may be due to a blocked port, missing dependencies, 
+13:29:50  [Apache] 	improper privileges, a crash, or a shutdown by another method.
+13:29:50  [Apache] 	Press the Logs button to view error logs and check
+13:29:50  [Apache] 	the Windows Event Viewer for more clues
+13:29:50  [Apache] 	If you need more help, copy and post this
+13:29:50  [Apache] 	entire log window on the forums
+13:31:01  [Apache] 	Status change detected: running
+13:32:18  [Apache] 	Status change detected: stopped
+13:32:18  [Apache] 	Error: Apache shutdown unexpectedly.
+13:32:18  [Apache] 	This may be due to a blocked port, missing dependencies, 
+13:32:18  [Apache] 	improper privileges, a crash, or a shutdown by another method.
+13:32:18  [Apache] 	Press the Logs button to view error logs and check
+13:32:18  [Apache] 	the Windows Event Viewer for more clues
+13:32:18  [Apache] 	If you need more help, copy and post this
+13:32:18  [Apache] 	entire log window on the forums
+13:34:18  [Apache] 	Status change detected: running
+13:34:27  [Apache] 	Status change detected: stopped
+13:34:27  [Apache] 	Error: Apache shutdown unexpectedly.
+13:34:27  [Apache] 	This may be due to a blocked port, missing dependencies, 
+13:34:27  [Apache] 	improper privileges, a crash, or a shutdown by another method.
+13:34:27  [Apache] 	Press the Logs button to view error logs and check
+13:34:27  [Apache] 	the Windows Event Viewer for more clues
+13:34:27  [Apache] 	If you need more help, copy and post this
+13:34:27  [Apache] 	entire log window on the forums
+13:35:16  [main] 	Deinitializing Modules
+13:35:16  [main] 	Deinitializing Control Panel
+
+14:02:47  [main] 	Initializing Control Panel
+14:02:47  [main] 	Windows Version:  Home  64-bit
+14:02:47  [main] 	XAMPP Version: 8.2.4
+14:02:47  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+14:02:47  [main] 	You are not running with administrator rights! This will work for
+14:02:47  [main] 	most application stuff but whenever you do something with services
+14:02:47  [main] 	there will be a security dialogue or things will break! So think 
+14:02:47  [main] 	about running this application with administrator rights!
+14:02:47  [main] 	XAMPP Installation Directory: "d:\documents\moodlewindowsinstaller-latest-500\server\"
+14:02:47  [main] 	Checking for prerequisites
+14:02:48  [main] 	All prerequisites found
+14:02:48  [main] 	Initializing Modules
+14:02:48  [mysql] 	XAMPP MySQL is already running on port 3306
+14:02:48  [main] 	The FileZilla module is disabled
+14:02:48  [main] 	The Mercury module is disabled
+14:02:48  [Tomcat] 	Problem detected: Tomcat Not Found!
+14:02:48  [Tomcat] 	Disabling Tomcat buttons
+14:02:48  [Tomcat] 	Run this program from your XAMPP root directory!
+14:02:48  [Tomcat] 	Problem detected: Required Tool catalina_start.bat Not Found!
+14:02:48  [Tomcat] 	Problem detected: Required Tool catalina_stop.bat Not Found!
+14:02:48  [Tomcat] 	Problem detected: Required Tool catalina_service.bat Not Found!
+14:02:48  [main] 	Starting Check-Timer
+14:02:48  [main] 	Control Panel Ready
+14:02:53  [Apache] 	Attempting to start Apache app...
+14:02:54  [Apache] 	Status change detected: running
+18:53:00  [Apache] 	Attempting to stop Apache (PID: 26948)
+18:53:00  [Apache] 	Attempting to stop Apache (PID: 7048)
+18:53:01  [Apache] 	Status change detected: stopped
+18:53:03  [mysql] 	Attempting to stop MySQL app...
+18:53:03  [mysql] 	Status change detected: stopped
+19:17:41  [Apache] 	Status change detected: running
+19:17:41  [mysql] 	Status change detected: running
+19:17:42  [Apache] 	Status change detected: stopped
+19:17:47  [mysql] 	Status change detected: stopped
+19:18:13  [Apache] 	Status change detected: running
+19:18:13  [mysql] 	Status change detected: running
+21:33:01  [Apache] 	Status change detected: stopped
+21:42:05  [main] 	Deinitializing Modules
+21:42:05  [main] 	Deinitializing Control Panel
+
